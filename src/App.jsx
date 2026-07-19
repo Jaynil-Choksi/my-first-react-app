@@ -5,7 +5,7 @@ import heroImg from './assets/hero.png'
 import './App.css'
 
 function App() {
- return(<h1>Hello, React!</h1>);
+ return(<h1>Hello, React!, How are you</h1>);
 }
 
 export default App
